@@ -1,0 +1,36 @@
+{
+	"name": "obsidian-grades-reviews",
+	"version": "1.0.0",
+	"description": "Insert Grades.com reviews, a weekly review digest, or a business's rating and review count into Obsidian notes.",
+	"main": "main.js",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"version": "node version-bump.mjs && git add manifest.json versions.json",
+		"lint": "eslint .",
+		"test": "vitest run"
+	},
+	"keywords": ["obsidian", "obsidian-plugin", "grades.com", "reviews", "customer reviews", "review management"],
+	"author": "Grades.com",
+	"homepage": "https://www.grades.com",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/smart-sites/obsidian-grades-reviews.git"
+	},
+	"license": "MIT",
+	"devDependencies": {
+		"@eslint/js": "^9.39.4",
+		"@types/node": "^22.15.17",
+		"esbuild": "0.25.5",
+		"eslint": "^9.39.4",
+		"eslint-plugin-obsidianmd": "^0.4.0",
+		"globals": "^17.6.0",
+		"jiti": "^2.6.1",
+		"obsidian": "1.16.0",
+		"typescript": "^5.8.3",
+		"typescript-eslint": "^8.59.1",
+		"vitest": "^3.2.4"
+	}
+}

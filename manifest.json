@@ -1,0 +1,10 @@
+{
+	"id": "grades-reviews",
+	"name": "Grades.com Reviews",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.2",
+	"description": "Insert a business's latest Grades.com reviews, a weekly review digest, or its rating and review count into your notes. Requires a Grades.com account.",
+	"author": "Grades.com",
+	"authorUrl": "https://www.grades.com",
+	"isDesktopOnly": false
+}
